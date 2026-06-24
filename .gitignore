@@ -1,0 +1,10 @@
+.venv/
+.vscode/
+build/
+dist/
+dist-old/
+output/
+images/
+models/
+.kilo/
+__pycache__/
